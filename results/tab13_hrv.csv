@@ -1,0 +1,4 @@
+source,n_intervals,mean_HR_BPM,SDNN_ms,RMSSD_ms,pNN50_pct,LF_HF
+reference annotations,368,74.0884,32.9627,42.1854,6.53951,0.108879
+detected (clean),368,74.0877,33.0582,42.4265,6.53951,0.106945
+detected (em 6 dB),368,74.0877,33.0601,42.3967,6.53951,0.106073

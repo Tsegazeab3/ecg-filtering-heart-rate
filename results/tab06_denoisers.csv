@@ -1,0 +1,27 @@
+noise,method,noise_SNR_improvement_dB,residual_noise_PRD_pct,correlation_noisy_vs_clean_output,R_amplitude_error_pct,beat_shape_distortion_of_clean_pct
+bw,chain zero-phase,18.9193,3.53118,0.999314,0.308241,8.66787
+bw,chain causal (delay-compensated),14.8997,5.33576,0.9985,0.580007,18.9635
+bw,median baseline + notch + LP,17.5062,4.2076,0.999013,0.472791,11.5749
+bw,chain + starlet soft,19.5559,4.08555,0.9991,0.399433,33.1249
+bw,chain + starlet hard,18.7516,3.62687,0.99929,0.302239,24.0205
+bw,oracle NLMS ANC,29.2527,0.816415,0.999965,0.111569,9.046
+bw,oracle RLS ANC,44.592,0.147242,0.999999,0.0502772,1.68231
+em,chain zero-phase,3.03393,21.4223,0.976533,2.40891,8.66787
+em,chain causal (delay-compensated),2.77105,21.5527,0.976479,2.48323,18.9635
+em,median baseline + notch + LP,3.4575,20.9259,0.977342,2.29498,11.5749
+em,chain + starlet soft,4.95067,21.6346,0.974958,4.33003,33.1249
+em,chain + starlet hard,4.35077,18.7637,0.981699,2.35775,24.0205
+em,oracle NLMS ANC,26.3003,1.04398,0.999944,0.126839,38.4747
+em,oracle RLS ANC,47.0354,0.111967,0.999999,0.0168625,2.84534
+ma,chain zero-phase,8.03232,11.6949,0.993136,1.13025,8.66787
+ma,chain causal (delay-compensated),6.91868,13.0533,0.991475,1.33715,18.9635
+ma,median baseline + notch + LP,8.59191,11.248,0.993581,1.13083,11.5749
+ma,chain + starlet soft,10.1643,11.5754,0.993649,3.85692,33.1249
+ma,chain + starlet hard,9.99914,9.62264,0.995247,1.15374,24.0205
+ma,oracle NLMS ANC,24.3431,1.34233,0.999909,0.134349,19.2455
+ma,oracle RLS ANC,35.9809,0.396037,0.999992,0.040431,1.17831
+pl,chain zero-phase,30.7379,0.861509,0.999962,0.0126687,8.66787
+pl,chain causal (delay-compensated),29.8481,0.934927,0.999955,0.121533,18.9635
+pl,median baseline + notch + LP,15.0495,5.40888,0.998479,0.957197,11.5749
+pl,chain + starlet soft,28.8364,1.36132,0.999911,0.420485,33.1249
+pl,chain + starlet hard,26.7969,1.40126,0.999897,0.185792,24.0205

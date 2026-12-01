@@ -1,0 +1,13 @@
+condition,record,MAE_BPM,RMSE_BPM,windows_compared,windows_total
+clean,syn01,0,0,9,9
+clean,syn02,0,0,9,9
+clean,syn03,0,0,9,9
+clean,syn04,0,0,9,9
+em 6 dB,syn01,0.27186,0.608657,9,9
+em 6 dB,syn02,0.0274851,0.0824553,9,9
+em 6 dB,syn03,0.129661,0.309042,9,9
+em 6 dB,syn04,0.0184907,0.0554721,9,9
+ma 6 dB,syn01,0.0217411,0.0461198,9,9
+ma 6 dB,syn02,0,0,9,9
+ma 6 dB,syn03,0.0154437,0.0463312,9,9
+ma 6 dB,syn04,0.0367647,0.110294,9,9

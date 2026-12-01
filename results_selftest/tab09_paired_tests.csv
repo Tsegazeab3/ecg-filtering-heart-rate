@@ -1,0 +1,4 @@
+comparison,mean_F1_difference,wilcoxon_p
+pt vs simple,-0.000195194,1
+pt vs wavelet,0.0418532,0.125
+pt vs pt-causal,0.000598793,0.5

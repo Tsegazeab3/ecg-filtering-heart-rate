@@ -1,0 +1,5 @@
+case,none,fixed notch Q=30,fixed notch Q=10,LMS at nominal f0,LMS tracked f0
+constant +0.00 Hz,0,-81.1729,-97.6829,-84.1438,-40.4491
+constant +0.25 Hz,0,-12.3156,-21.6324,-13.4288,-40.2185
+constant +0.50 Hz,0,-7.00768,-15.7107,-7.95119,-53.0679
+drift 60 +/- 0.5 Hz,0,-9.77028,-18.6727,-10.7694,-30.9337

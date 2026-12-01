@@ -1,0 +1,58 @@
+NOTE: test settings are active (synthetic data).
+ECG filtering and heart-rate detection project  (30-Nov-2026 14:53:49)
+Educational signal-processing project, not a diagnostic system. No clinical claims.
+Data source: synthetic | records: 4 | fs = 360 Hz | 90 s per record
+
+=== Exp 1: noise characterisation (record syn01, source: synthetic) ===
+  no distinct 45-65 Hz line in record syn01
+
+=== Exp 2: filter design and comparison ===
+  baseline sweep (beat-shape distortion): 0.0% at 0.05 Hz, 0.4% at 0.50 Hz, 11.1% at 2.00 Hz; wander removal 1.0 dB at 0.05 Hz vs 14.1 dB at 0.50 Hz
+  drifting mains: residual -9.8 dB (fixed Q=30), -18.7 dB (Q=10), -30.9 dB (tracked LMS)
+  causal chain delays the R wave by 11.1 ms; zero-phase by 0.0 ms
+
+=== Exp 3: denoising comparison (12 dB input) ===
+  bw : best noise SNR improvement 45.7 dB (oracle RLS ANC); practical chain 14.1 dB with 1.4% beat-shape distortion
+  em : best noise SNR improvement 44.0 dB (oracle RLS ANC); practical chain 0.0 dB with 1.4% beat-shape distortion
+  ma : best noise SNR improvement 40.9 dB (oracle RLS ANC); practical chain 9.9 dB with 1.4% beat-shape distortion
+  pl : best noise SNR improvement 29.8 dB (chain causal (delay-compensated)); practical chain 24.1 dB with 1.4% beat-shape distortion
+
+=== Exp 4: R-peak detection comparison ===
+  record syn01 done (1/4)
+  record syn02 done (2/4)
+  record syn03 done (3/4)
+  record syn04 done (4/4)
+  mean F1 over all noisy conditions (95% bootstrap CI over records):
+    simple     0.993 [0.993, 0.994]
+    pt         0.993 [0.992, 0.994]
+    wavelet    0.951 [0.949, 0.954]
+    pt-causal  0.992 [0.992, 0.993]
+    Wilcoxon pt vs simple   : mean difference -0.000, p = 1.0000 (n = 4 records)
+    Wilcoxon pt vs wavelet  : mean difference +0.042, p = 0.1250 (n = 4 records)
+    Wilcoxon pt vs pt-causal: mean difference +0.001, p = 0.5000 (n = 4 records)
+  tolerance sensitivity (PT, 6 dB): [0.05 0.998;0.1 0.998;0.15 0.998]
+
+=== Exp 5: BPM and HRV ===
+  clean   : BPM MAE 0.00, RMSE 0.00 (n = 36 windows of 10 s), bias +0.00 BPM
+  em 6 dB : BPM MAE 0.11, RMSE 0.34 (n = 36 windows of 10 s), bias +0.10 BPM
+  ma 6 dB : BPM MAE 0.02, RMSE 0.06 (n = 36 windows of 10 s), bias -0.01 BPM
+  worked example saved: RR = 0.9417 s -> 63.72 BPM
+  HRV sensitivity: RMSSD 61.5 ms with perfect beats, 61.7 ms after 5 false beats (+0%)
+
+=== Exp 6: signal quality index ===
+  all windows: MAE 0.42 BPM | gated at SQI >= 0.8: MAE 0.09 BPM, 81% of windows kept
+  natural records (36 windows, 0 without a BPM estimate): MAE 0.00 BPM at SQI >= 0 | 0.00 BPM at SQI >= 0.8 with 100% of windows kept
+
+=== Exp 7: systems and robustness study ===
+  streaming (64-sample blocks) equals batch filtering: max difference 1.2e-13; chain group delay at 10 Hz 11.5 ms
+  causal detector decision latency (integrator peak after the R wave): 139 ms; filter compute 0.26 us/sample
+  runtime per second of ECG (chain + detector): simple 0.075 ms, PT 0.074 ms, wavelet 0.060 ms
+  sampling rate (mean of 4 records): F1 = [1 1 1 1] at fs = [360 250 125 100] Hz
+  quantisation F1 (coefficients, 18..8 bit): [1 1 1 0 0 0] (0 = unstable filter)
+  ablation mean F1: full chain 1.000 | no high-pass 1.000 | no notch 1.000 | no low-pass 1.000 | no cleaning 1.000
+  causal vs offline PT (em 12 dB): F1 1.000 vs 1.000, R-location offset 11.1 ms vs -0.0 ms
+
+=== Exp 8: PPG extension ===
+  source: synthetic | PPG pulses 296, ECG beats 296 | BPM MAE 0.26, bias -0.14 BPM over 24 windows
+
+Finished in 26.7 s. Results are in results_selftest/

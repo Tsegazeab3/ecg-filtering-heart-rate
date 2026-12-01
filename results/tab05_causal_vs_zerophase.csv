@@ -1,0 +1,3 @@
+mode,R_peak_delay_ms,R_amplitude_diff_vs_zerophase_pct,PRD_vs_zerophase_pct_after_delay_compensation,ST_shift_vs_zerophase_uV
+zero-phase (filtfilt style),0,0,0,0
+causal (filter),11.1111,3.025,21.784,-21.8628

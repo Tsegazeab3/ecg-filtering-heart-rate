@@ -1,0 +1,11 @@
+what_is_quantised,bits,filters_stable,F1
+input samples,16,1,0.979011
+input samples,12,1,0.979011
+input samples,10,1,0.978774
+input samples,8,1,0.978471
+filter coefficients,18,1,0.97884
+filter coefficients,16,1,0.967377
+filter coefficients,14,1,0.976752
+filter coefficients,12,0,0
+filter coefficients,10,0,0
+filter coefficients,8,0,0

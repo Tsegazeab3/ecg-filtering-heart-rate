@@ -1,0 +1,6 @@
+variant,mean_F1,F1_ci_low,F1_ci_high
+full chain,1,1,1
+no high-pass,1,1,1
+no notch,1,1,1
+no low-pass,1,1,1
+no cleaning,1,1,1

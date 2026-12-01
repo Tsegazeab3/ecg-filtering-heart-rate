@@ -1,0 +1,5 @@
+Worked BPM example, record syn01, fs = 360 Hz
+Two successive R peaks at samples 181 and 520
+RR = (520 - 181) / 360 = 339 / 360 = 0.9417 s
+Instantaneous BPM = 60 / RR = 60 / 0.9417 = 63.72 BPM
+Average BPM over the record = 60 / mean(RR) = 60 / 0.9078 = 66.09 BPM (median-based: 66.26 BPM)

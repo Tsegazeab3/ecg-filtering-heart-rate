@@ -1,0 +1,5 @@
+record,pct_power_below_0p5Hz,pct_power_5_25Hz,pct_power_above_40Hz,mains_line_Hz_45_65_NaN_if_none
+syn01,0.0873579,64.5524,0.014211,NaN
+syn02,0.0775287,65.2484,0.0144529,NaN
+syn03,0.0647181,67.606,0.0144858,NaN
+syn04,0.0772448,67.4655,0.015082,NaN

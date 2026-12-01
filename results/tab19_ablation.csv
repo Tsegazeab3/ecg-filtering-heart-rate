@@ -1,0 +1,6 @@
+variant,mean_F1,F1_ci_low,F1_ci_high
+full chain,0.949392,0.849635,1
+no high-pass,0.950336,0.852468,1
+no notch,0.949707,0.850582,1
+no low-pass,0.94812,0.845819,1
+no cleaning,0.947478,0.843895,1
